@@ -1,0 +1,1 @@
+export function EmptyState({ title = 'Nothing here yet', detail = 'Try changing your search or add a new record.' }) { return <div className="empty-state"><strong>{title}</strong><span>{detail}</span></div> }

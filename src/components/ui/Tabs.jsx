@@ -1,0 +1,1 @@
+export function Tabs({ items, active, onChange }) { return <div className="tabs">{items.map((item) => <button className={active === item ? 'tab-active' : ''} onClick={() => onChange(item)} key={item}>{item}</button>)}</div> }

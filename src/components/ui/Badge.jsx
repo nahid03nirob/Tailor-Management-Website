@@ -1,0 +1,2 @@
+const tones = { Pending: 'amber', 'In Production': 'blue', Ready: 'violet', Delivered: 'green', Cancelled: 'red', Unpaid: 'red', 'Partially Paid': 'amber', Paid: 'green', 'Out for Delivery': 'blue', 'In Stock': 'green', 'Low Stock': 'amber', 'Out of Stock': 'red' }
+export function Badge({ children }) { const tone = tones[children] || 'gray'; return <span className={`status status-${tone}`}><i />{children}</span> }
